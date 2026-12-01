@@ -6,25 +6,7 @@ topics: ["React","Firebase","ReactRouter","セキュリティ","個人開発"]
 published: true
 published_at: 2026-12-08 00:00
 ---
-Zennや技術系ブログにそのままコピー＆ペーストして投稿できる構成案を作成しました。
 
----
-
-## 📋 ブログ登録用メタ情報（Zenn / 技術系ブログ設定案）
-
-* **記事タイトル案（いずれかを選択）:**
-* 【Firebase】Cloud Firestoreのセキュリティルール設計：本人（`request.auth.uid`）のみアクセスを許可する鉄板パターン
-* テストモード卒業！サブコレクション（`users/{userId}/...`）の個人データを安全に守るFirestoreパーミッション設定
-
-
-* **推奨トピック（タグ）:** `Firebase` `Firestore` `セキュリティ` `React` `個人開発`
-* **記事タイプ:** Tech（技術記事）
-
----
-
-## 📝 記事本文（Markdownコピー＆ペースト用）
-
-```markdown
 こんにちは！FirebaseのNoSQLデータベースである **Cloud Firestore** を開発初期に「テストモード」で立ち上げたまま、そのまま実装を進めていませんか？
 
 テストモードは開発を素早く始められる反面、**「URL（プロジェクトID）さえ分かれば、世界中の誰でもデータの読み書き・削除ができてしまう」**という非常に危険な状態です。本番公開はもちろん、開発中であっても早い段階で適切なアクセス制限（セキュリティルール）を設定しておく必要があります。
@@ -37,7 +19,6 @@ Zennや技術系ブログにそのままコピー＆ペーストして投稿で�
 
 今回保護するFirestoreのデータベース構造は、ユーザーID（UID）を親ドキュメントとし、その配下に機能ごとのサブコレクションをぶら下げる設計です[cite: 1]。
 
-```text
 users (コレクション)
  └─ {userId} (ユーザーごとのドキュメントID = AuthenticationのUID)
      ├─ customPrompts (サブコレクション：ユーザー個別のプロンプト設定)
@@ -55,7 +36,7 @@ users (コレクション)
 
 Firebaseコンソールの「Firestore Database」＞「ルール」タブ、またはローカルの `firestore.rules` ファイルに以下のルールを記述します。
 
-```javascript
+```
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
