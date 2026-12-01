@@ -19,6 +19,7 @@ published_at: 2026-12-08 00:00
 
 今回保護するFirestoreのデータベース構造は、ユーザーID（UID）を親ドキュメントとし、その配下に機能ごとのサブコレクションをぶら下げる設計です[cite: 1]。
 
+```
 users (コレクション)
  └─ {userId} (ユーザーごとのドキュメントID = AuthenticationのUID)
      ├─ customPrompts (サブコレクション：ユーザー個別のプロンプト設定)
