@@ -1,5 +1,5 @@
 ---
-title: "【Firebase】Cloud Firestoreのセキュリティルール設計：本人（request.auth.uid）のみアクセスを許可する鉄板パターン"
+title: "【Firebase】Cloud Firestoreのセキュリティルール設計：本人のみアクセスを許可する鉄板パターン"
 emoji: "👏"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["React","Firebase","ReactRouter","セキュリティ","個人開発"]
