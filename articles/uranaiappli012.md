@@ -1,5 +1,5 @@
 ---
-title: 【amplify firebase】個人開発で「PHP＋自前サーバー」を卒業し、FirebaseとAWS Amplify Gen 2を選んだ理由
+title: 【amplify firebase】「PHP＋自前サーバー」を卒業し、FirebaseとAWS Amplifyを選んだ理由
 emoji: 🐡
 type: tech
 topics:
